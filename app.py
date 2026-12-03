@@ -37,7 +37,60 @@ otras_num = [c for c in num_cols if c not in prioritarias]
 otras_cat = [c for c in cat_cols if c not in prioritarias]
 
 entradas = {}
+LABELS_ES = {
+    "light_conditions": "Condiciones de luz",
+    "age_band_of_driver": "Rango de edad del conductor",
+    "type_of_collision": "Tipo de colisión",
+    "hour": "Hora del accidente",
+    "day_of_week": "Día de la semana",
+    "sex_of_driver": "Sexo del conductor",
+    "educational_level": "Nivel educativo",
+    "vehicle_driver_relation": "Relación conductor-vehículo",
+    "driving_experience": "Experiencia de conducción",
+    "type_of_vehicle": "Tipo de vehículo",
+    "owner_of_vehicle": "Propietario del vehículo",
+    "service_year_of_vehicle": "Antigüedad del vehículo",
+    "defect_of_vehicle": "Defecto del vehículo",
+    "area_accident_occured": "Zona del accidente",
+    "lanes_or_medians": "Carriles o separadores",
+    "road_allignment": "Alineación de la vía",
+    "types_of_junction": "Tipo de intersección",
+    "road_surface_type": "Tipo de superficie de vía",
+    "road_surface_conditions": "Estado de la superficie",
+    "weather_conditions": "Condiciones climáticas",
+    "number_of_vehicles_involved": "Vehículos involucrados",
+    "number_of_casualties": "Número de heridos/víctimas",
+    "vehicle_movement": "Movimiento del vehículo",
+    "casualty_class": "Clase de víctima",
+    "sex_of_casualty": "Sexo de la víctima",
+    "age_band_of_casualty": "Edad de la víctima",
+    "casualty_severity": "Severidad de la víctima",
+    "work_of_casuality": "Ocupación de la víctima",
+    "fitness_of_casuality": "Estado físico de la víctima",
+    "pedestrian_movement": "Movimiento del peatón",
+    "cause_of_accident": "Causa del accidente",
+}
 
+OPTIONS_ES = {
+    "Unknown": "Desconocido",
+    "Daylight": "Luz de día",
+    "Darkness - lights lit": "Oscuridad - luces encendidas",
+    "Darkness - no lighting": "Oscuridad - sin iluminación",
+    "Darkness - lights unlit": "Oscuridad - luces apagadas",
+    "Under 18": "Menor de 18",
+    "Over 51": "Mayor de 51",
+    "Vehicle with vehicle collision": "Choque entre vehículos",
+    "Collision with roadside objects": "Choque contra objetos en vía",
+    "Collision with pedestrians": "Atropello a peatón",
+    "Rollover": "Volcadura",
+    "Collision with animals": "Choque con animales",
+    "Fall from vehicles": "Caída desde vehículo",
+    "Other": "Otro",
+    "Male": "Masculino",
+    "Female": "Femenino",
+    "Monday": "Lunes", "Tuesday": "Martes", "Wednesday": "Miércoles",
+    "Thursday":
+    
 def render_input(col, container):
     if col in num_cols:
         min_v, max_v, med_v = num_ranges[col]
