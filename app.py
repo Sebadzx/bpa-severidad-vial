@@ -90,7 +90,8 @@ OPTIONS_ES = {
     "Female": "Femenino",
     "Monday": "Lunes", "Tuesday": "Martes", "Wednesday": "Miércoles",
     "Thursday":
-    
+    }
+
 def render_input(col, container):
     if col in num_cols:
         min_v, max_v, med_v = num_ranges[col]
